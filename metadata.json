@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Smart Task Manager",
+  "description": "A high-performance Todo application powered by Supabase for persistence and Gemini AI for intelligent task breakdowns and productivity insights.",
+  "requestFramePermissions": []
+}
